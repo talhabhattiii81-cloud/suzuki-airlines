@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+
+    <title>Suzuki Airlines | Captain Talha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="brand">
+        <span class="suzuki-mark">S</span>
+        <div>
+            <h2>SUZUKI</h2>
+            <p>AIRLINES</p>
+        </div>
+    </div>
+
+    <button class="sound-button" id="soundButton" aria-label="Play welcome">
+        🔊
+    </button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="welcome">
+        <p>WELCOME TO</p>
+        <h1>SUZUKI <span>AIRLINES</span></h1>
+        <h2>✦ Captain Talha ✦</h2>
+        <p class="slogan">Drive Your Dream</p>
+
+        <button class="gold-button" id="welcomeButton">
+            ▶ PLAY WELCOME
+        </button>
+    </div>
+
+    <div class="car-stage">
+        <img src="assets/alto.png"
+             alt="White Pakistani Suzuki Alto with number plate AEP-246"
+             class="hero-car">
+
+        <div class="number-plate">AEP-246</div>
+    </div>
+
+    <p class="car-caption">YOUR RIDE. YOUR JOURNEY.</p>
+
+    <button class="gold-button" onclick="showSection('cars')">
+        EXPLORE YOUR ALTO →
+    </button>
+
+</section>
+
+<section class="quick-links">
+    <button onclick="showSection('cars')">🚘<span>Our Car</span></button>
+    <button onclick="showSection('features')">⭐<span>Features</span></button>
+    <button onclick="showSection('about')">ⓘ<span>About Us</span></button>
+    <button onclick="showSection('support')">🎧<span>Support</span></button>
+</section>
+
+<section class="content-section" id="cars">
+    <p class="gold-label">YOUR FEATURED VEHICLE</p>
+    <h2>Meet Your <span>Suzuki Alto</span></h2>
+
+    <div class="car-card">
+        <img src="assets/alto.png" alt="White Suzuki Alto">
+
+        <div class="car-details">
+            <h3>Suzuki Alto</h3>
+            <p>White • Pakistan Model</p>
+            <p class="plate-text">NUMBER PLATE: AEP-246</p>
+
+            <button class="gold-button" id="detailsButton">
+                VIEW CAR DETAILS
+            </button>
+
+            <div id="detailsText" class="hidden">
+                <p>Vehicle: Suzuki Alto</p>
+                <p>Colour: White</p>
+                <p>Registration: AEP-246</p>
+                <p>Welcome aboard, Captain Talha!</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="content-section" id="features">
+    <p class="gold-label">THE EXPERIENCE</p>
+    <h2>Our Features</h2>
+    <p>Luxury design, welcome voice and a special car showcase.</p>
+</section>
+
+<section class="content-section" id="about">
+    <p class="gold-label">ABOUT US</p>
+    <h2>Suzuki Airlines</h2>
+    <p>A special digital journey featuring Captain Talha's Suzuki Alto.</p>
+</section>
+
+<section class="content-section" id="support">
+    <p class="gold-label">SUPPORT</p>
+    <h2>Welcome Aboard!</h2>
+    <p>Thank you for visiting Suzuki Airlines.</p>
+</section>
+
+</main>
+
+<nav class="bottom-nav">
+    <button onclick="showSection('home')">⌂<span>Home</span></button>
+    <button onclick="showSection('cars')">🚘<span>Cars</span></button>
+    <button onclick="showSection('features')">★<span>Features</span></button>
+    <button onclick="showSection('about')">●<span>Profile</span></button>
+</nav>
+
+<script src="script.js"></script>
+
+</body>
+</html>
