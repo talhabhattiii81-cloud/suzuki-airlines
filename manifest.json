@@ -1,1 +1,9 @@
-
+{
+  "name": "Suzuki Airlines",
+  "short_name": "Suzuki Airlines",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#d4af37",
+  "description": "Your personal Suzuki Alto experience."
+}
